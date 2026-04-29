@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧠 Universal AI Prompt Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="header">
+            <div class="logo">🧠 PromptGenius AI</div>
+            <div class="tagline">Transform ANY link into perfect AI prompts instantly</div>
+        </div>
+
+        <div class="input-section">
+            <input type="url" class="url-input" id="urlInput" placeholder="📎 Paste any YouTube, Instagram, TikTok, Image, or Web link here...">
+            
+            <div class="content-type-selector">
+                <button class="content-type-btn active" data-type="auto">🔮 Auto-Detect</button>
+                <button class="content-type-btn" data-type="video">🎥 Video</button>
+                <button class="content-type-btn" data-type="image">🖼️ Image</button>
+                <button class="content-type-btn" data-type="web">🌐 Webpage</button>
+            </div>
+
+            <button class="generate-btn" onclick="generatePrompt()">
+                ✨ Generate AI Prompt
+            </button>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <div class="status analyzing" id="status">🔍 AI is analyzing your content...</div>
+        </div>
+
+        <div class="result-section" id="resultSection">
+            <div class="preview-container">
+                <img class="preview-image" id="previewImage" alt="Content Preview" style="display: none;">
+                <div id="previewPlaceholder">Preview will appear here</div>
+            </div>
+            
+            <div class="prompt-section">
+                <div class="prompt-header">
+                    <div class="prompt-title">🎯 Generated AI Prompt</div>
+                    <div class="action-buttons">
+                        <button class="copy-btn" onclick="copyPrompt()">📋 Copy</button>
+                        <button class="download-btn" onclick="downloadPrompt()">💾 Download</button>
+                    </div>
+                </div>
+                <div class="ai-prompt" id="aiPrompt"></div>
+            </div>
+        </div>
+    </div>
+    <script src="javascript.js"></script>
+</body>
+</html>
